@@ -1,16 +1,16 @@
-<p align="center">
+﻿<p align="center">
   <a href="https://ag.tavardt.com/br/">
     <img src="https://ag.tavardt.com/img/tavardt-banner.png" alt="TAVARDT" width="1024" />
   </a>
 </p>
 
-# TAVARDT Brasil | Engenharia Web, Cibersegurança e Arquitetura de Crescimento Digital
+# Engenharia Web, Cibersegurança e Arquitetura de Crescimento Digital
 
 A TAVARDT é uma consultoria de engenharia digital, prática de ciberdefesa e firma de arquitetura de crescimento especializada em aplicações web de missão crítica, mitigação proativa de ameaças e sistemas de aquisição digital orientados a dados.
 
 Este repositório atua como o hub central de distribuição técnica e documentação para as operações no Brasil e América Latina, alinhado com as diretrizes de privacidade e segurança da informação nacionais (Lei Geral de Proteção de Dados - LGPD, Lei nº 13.709/2018, normas da Autoridade Nacional de Proteção de Dados - ANPD, Marco Civil da Internet - Lei nº 12.965/2014, e recomendações técnicas do CERT.br e CGI.br).
 
----
+***
 
 ## 1. Portais Principais
 
@@ -18,7 +18,7 @@ Este repositório atua como o hub central de distribuição técnica e documenta
 * [Suite de Diagnóstico e Verificação Técnica](https://tools.tavardt.com/br/)
 * [Contato Técnico e Governança de Projetos](https://ag.tavardt.com/br/contato/)
 
----
+***
 
 ## 2. Serviços Técnicos e Estratégicos
 
@@ -36,6 +36,15 @@ Este repositório atua como o hub central de distribuição técnica e documenta
 * [Hardening e Correção de Falhas PHP em Servidor](https://ag.tavardt.com/br/ciberseguranca/correcao-falha-php-servidor/): Remediação de código legado, erradicação de injeções SQL e configuração blindada de PHP-FPM.
 * [Proteção de Certificados eMudhra](https://ag.tavardt.com/br/ciberseguranca/comprometimento-certificados-emudhra/): Auditoria do ciclo de vida de chaves criptográficas, revogação de tokens comprometidos e alinhamento com autoridades certificadoras.
 
+### Engenharia Cloudflare e Segurança de Borda
+* [Central de Engenharia Cloudflare](https://ag.tavardt.com/br/cloudflare/): Arquitetura completa de borda, redução global de latência e governança de firewall de aplicação web (WAF).
+* [Migração DNS sem Downtime e Firewall WAF](https://ag.tavardt.com/br/cloudflare/migracao-dns-waf/): Transição de nameservers com paridade BIND sem perda de registros, TLS 1.3 Full (Strict), regras OWASP e DNSSEC.
+* [Otimização de Cache Edge e Tiered Cache](https://ag.tavardt.com/br/cloudflare/otimizacao-cache-edge/): Topologia Tiered Cache para cache-hit acima de 85%, Cache Reserve em R2 e TTFB abaixo de 150ms.
+* [Segurança Zero Trust e Túneis Cloudflare](https://ag.tavardt.com/br/cloudflare/acesso-zero-trust/): Substituição de VPNs lentas por Cloudflare Access, túneis criptografados cloudflared, SSO/MFA e postura de dispositivo.
+* [Engenharia Cloudflare Workers e Serverless](https://ag.tavardt.com/br/cloudflare/engenharia-workers/): Microsserviços em Isolates V8 sem cold-start, roteamento Geo/ASN, Workers KV, banco D1 e Durable Objects.
+* [GTM Server-Side em Cloudflare Workers](https://ag.tavardt.com/br/cloudflare/gtm-server-side/): Tagging 100% first-party sob subdomínio apex, cookies HTTPOnly imunes a ad-blockers e Meta CAPI / Google Ads S2S.
+* [Escudo Anti-DDoS para WordPress e LiteSpeed](https://ag.tavardt.com/br/cloudflare/wordpress-litespeed-ddos/): Ocultação do IP de origem, bloqueio de xmlrpc.php, defesa contra força bruta em wp-login e mitigação HTTP Flood L7.
+
 ### Engenharia Web e Arquitetura Cloud
 * [Desenvolvimento Web Sob Medida](https://ag.tavardt.com/br/web-design/desenvolvimento-web/): Aplicações web de alto desempenho, renderização estática e computação em borda para tempos de carregamento inferiores a um segundo.
 * [Design Responsivo e Performance Mobile](https://ag.tavardt.com/br/web-design/design-responsivo/): Interfaces fluidas adaptadas a qualquer viewport móvel, construídas para eliminar deslocamentos visuais e latência.
@@ -43,6 +52,15 @@ Este repositório atua como o hub central de distribuição técnica e documenta
 * [Design UX e UI Corporativo](https://ag.tavardt.com/br/web-design/design-ux-ui/): Arquitetura de navegação centrada na conversão, contraste acessível (WCAG 2.1 AA) e engenharia de microinterações.
 * [Estratégia de Conteúdo e Arquitetura Semântica](https://ag.tavardt.com/br/web-design/estrategia-conteudo/): Taxonomia técnica aprofundada, autoridade temática e estrutura semântica aderente ao Schema.org.
 * [Manutenção Contínua e Suporte Edge](https://ag.tavardt.com/br/web-design/manutencao-suporte/): Monitoramento de uptime sob SLA, aplicação proativa de patches de segurança e telemetria de desempenho contínuo.
+
+### Engenharia WordPress Corporativa e Blindagem
+* [Central de Engenharia WordPress](https://ag.tavardt.com/br/wordpress/): Arquitetura completa de produção, implantação orientada à segurança e ajuste de alta disponibilidade para plataformas WordPress.
+* [Blindagem de Segurança WordPress e Firewall WAF](https://ag.tavardt.com/br/wordpress/blindagem-seguranca-waf/): Ocultação do IP de origem, desativação de XML-RPC, regras OWASP Core Rule Set e proteção zero-trust para wp-admin.
+* [Desenvolvimento WordPress sob Medida e Gutenberg](https://ag.tavardt.com/br/wordpress/desenvolvimento-sob-medida/): Arquitetura limpa em PHP 8.3+ e blocos nativos Gutenberg sem page builders pesados para Core Web Vitals acima de 95.
+* [Manutenção Mensal WordPress e Suporte 24/7](https://ag.tavardt.com/br/wordpress/manutencao-mensal-suporte/): Atualizações isoladas em staging antes da produção, backups diários criptografados fora do servidor e monitoramento com SLA.
+* [Migração para Cloud e VPS de Alta Performance](https://ag.tavardt.com/br/wordpress/migracao-cloud-vps/): Migração zero-downtime para instâncias Cloud VPS NVMe com Redis Object Cache e continuidade integral de DNS e e-mails.
+* [Otimização de Velocidade WordPress e LiteSpeed](https://ag.tavardt.com/br/wordpress/otimizacao-velocidade-litespeed/): Configuração de OpenLiteSpeed/LiteSpeed Cache + ESI, QUIC/HTTP3, limpeza de banco de dados e TTFB abaixo de 200ms.
+* [Recuperação de Sites WordPress Hackeados](https://ag.tavardt.com/br/wordpress/recuperacao-site-hackeado/): Isolamento forense imediato, verificação de hashes SHA-256 do Core/plugins, erradicação de backdoors e remoção de alertas no Google Search Console.
 
 ### Tráfego Pago e Aquisição
 * [Auditoria e Consultoria de Tráfego Pago](https://ag.tavardt.com/br/trafego-pago/auditoria-consultoria/): Auditoria forense de desperdício de verba publicitária, mecânica de lances, vazamento de funis e modelos de atribuição.
@@ -73,16 +91,12 @@ Este repositório atua como o hub central de distribuição técnica e documenta
 * [Infraestrutura Operacional para Telegram](https://ag.tavardt.com/br/super-intelligence/telegram/): Canais seguros de comunicação interna e bots de alerta para incidentes operacionais em tempo real.
 * [Fluxos Conversacionais para Instagram DM](https://ag.tavardt.com/br/super-intelligence/instagram-dm/): Atendimento automatizado de prospects, regras de qualificação técnica e agendamento direto de reuniões executivas.
 
-### Engenharia WordPress Corporativa e Blindagem
-* [Central de Engenharia WordPress](https://ag.tavardt.com/br/wordpress/): Arquitetura completa de produção, implantação orientada à segurança e ajuste de alta disponibilidade para plataformas WordPress.
-* [Blindagem de Segurança WordPress e Firewall WAF](https://ag.tavardt.com/br/wordpress/blindagem-seguranca-waf/): Ocultação do IP de origem, desativação de XML-RPC, regras OWASP Core Rule Set e proteção zero-trust para wp-admin.
-* [Desenvolvimento WordPress sob Medida e Gutenberg](https://ag.tavardt.com/br/wordpress/desenvolvimento-sob-medida/): Arquitetura limpa em PHP 8.3+ e blocos nativos Gutenberg sem page builders pesados para Core Web Vitals acima de 95.
-* [Manutenção Mensal WordPress e Suporte 24/7](https://ag.tavardt.com/br/wordpress/manutencao-mensal-suporte/): Atualizações isoladas em staging antes da produção, backups diários criptografados fora do servidor e monitoramento com SLA.
-* [Migração para Cloud e VPS de Alta Performance](https://ag.tavardt.com/br/wordpress/migracao-cloud-vps/): Migração zero-downtime para instâncias Cloud VPS NVMe com Redis Object Cache e continuidade integral de DNS e e-mails.
-* [Otimização de Velocidade WordPress e LiteSpeed](https://ag.tavardt.com/br/wordpress/otimizacao-velocidade-litespeed/): Configuração de OpenLiteSpeed/LiteSpeed Cache + ESI, QUIC/HTTP3, limpeza de banco de dados e TTFB abaixo de 200ms.
-* [Recuperação de Sites WordPress Hackeados](https://ag.tavardt.com/br/wordpress/recuperacao-site-hackeado/): Isolamento forense imediato, verificação de hashes SHA-256 do Core/plugins, erradicação de backdoors e remoção de alertas no Google Search Console.
+<<<<<<< HEAD
+***
+=======
 
 ---
+>>>>>>> 9a9ef8b (docs(readme): add Corporate WordPress Engineering services and regional links)
 
 ## 3. Ferramentas Proprietárias de Diagnóstico Técnico
 
@@ -110,7 +124,7 @@ A suite de diagnósticos técnicos da TAVARDT está disponível publicamente par
 * [Verificador de Links Quebrados e Erros 404](https://tools.tavardt.com/br/verificador-links-quebrados/): Rastreia links internos e externos apontando para páginas inexistentes e falhas de DNS.
 * [Calculadora de ROI e CAC em Tráfego Pago](https://tools.tavardt.com/br/calculadora-roi-trafego-pago/): Modela Custo de Aquisição de Clientes (CAC), Retorno sobre o Investimento Publicitário (ROAS) e Lifetime Value (LTV).
 
----
+***
 
 ## 4. Governança Técnica e Padrões Operacionais
 
@@ -120,7 +134,7 @@ Todas as soluções de engenharia e implementações gerenciadas dentro do perí
 * Postura Máxima de Segurança: Imposição de TLS 1.3, Content Security Policy restritiva (CSP Nível 3), inclusão na lista HSTS Preload e validação criptográfica DNSSEC.
 * Conformidade Legal: Atendimento estrito à LGPD (Lei nº 13.709/2018), resoluções da ANPD, Marco Civil da Internet e normas técnicas do CERT.br.
 
----
+***
 
 ## 5. Contato e Consultas Institucionais
 
@@ -128,3 +142,7 @@ Todas as soluções de engenharia e implementações gerenciadas dentro do perí
 * Suite de Ferramentas Técnicas: [https://tools.tavardt.com/br/](https://tools.tavardt.com/br/)
 * Correio Eletrônico Institucional: [contact@tavardt.com](mailto:contact@tavardt.com)
 * Canal de Atendimento Direto: [Consulta Técnica Direta com a Sofia (WhatsApp)](https://wa.me/5584987721775?text=Ol%C3%A1%20Sofia,%20estou%20entrando%20em%20contato%20atrav%C3%A9s%20da%20organiza%C3%A7%C3%A3o%20GitHub%20da%20TAVARDT%20Brasil%20para%20uma%20consulta%20t%C3%A9cnica.)
+
+***
+
+© 2026 TAVARDT. Todos os direitos reservados.
