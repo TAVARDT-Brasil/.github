@@ -91,12 +91,7 @@ Este repositório atua como o hub central de distribuição técnica e documenta
 * [Infraestrutura Operacional para Telegram](https://ag.tavardt.com/br/super-intelligence/telegram/): Canais seguros de comunicação interna e bots de alerta para incidentes operacionais em tempo real.
 * [Fluxos Conversacionais para Instagram DM](https://ag.tavardt.com/br/super-intelligence/instagram-dm/): Atendimento automatizado de prospects, regras de qualificação técnica e agendamento direto de reuniões executivas.
 
-<<<<<<< HEAD
 ***
-=======
-
----
->>>>>>> 9a9ef8b (docs(readme): add Corporate WordPress Engineering services and regional links)
 
 ## 3. Ferramentas Proprietárias de Diagnóstico Técnico
 
