@@ -140,4 +140,4 @@ Todas as soluções de engenharia e implementações gerenciadas dentro do perí
 
 ***
 
-© 2026 TAVARDT. Todos os direitos reservados.
+© 2027 TAVARDT. Todos os direitos reservados.
